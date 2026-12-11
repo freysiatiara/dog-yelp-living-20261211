@@ -1,4 +1,6 @@
-# Your Dog's One-Line Yelp Review of Living With You
+# dog-yelp-living-20261211
+
+Your Dog's One-Line Yelp Review of Living With You.
 
 Entry for the make.fun bounty: https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde
 
